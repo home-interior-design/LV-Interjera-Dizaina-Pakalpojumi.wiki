@@ -1,0 +1,10 @@
+https://zaluzijas-un-aizkari.s3.eu-north-1.amazonaws.com/Interjera-Dizains/KML-dizaina-kartes/aizkaru-stangas/rigas-dizains-aizkaru-stangas-1.kml
+https://zaluzijas-un-aizkari.s3.eu-north-1.amazonaws.com/Interjera-Dizains/KML-dizaina-kartes/aizkaru-stangas/rigas-dizains-aizkaru-stangas-2.kml
+https://zaluzijas-un-aizkari.s3.eu-north-1.amazonaws.com/Interjera-Dizains/KML-dizaina-kartes/aizkaru-stangas/rigas-dizains-aizkaru-stangas-3.kml
+https://zaluzijas-un-aizkari.s3.eu-north-1.amazonaws.com/Interjera-Dizains/KML-dizaina-kartes/aizkaru-stangas/rigas-dizains-aizkaru-stangas-4.kml
+https://zaluzijas-un-aizkari.s3.eu-north-1.amazonaws.com/Interjera-Dizains/KML-dizaina-kartes/aizkaru-stangas/rigas-dizains-aizkaru-stangas-5.kml
+https://zaluzijas-un-aizkari.s3.eu-north-1.amazonaws.com/Interjera-Dizains/KML-dizaina-kartes/aizkaru-stangas/rigas-dizains-aizkaru-stangas-6.kml
+https://zaluzijas-un-aizkari.s3.eu-north-1.amazonaws.com/Interjera-Dizains/KML-dizaina-kartes/aizkaru-stangas/rigas-dizains-aizkaru-stangas-7.kml
+https://zaluzijas-un-aizkari.s3.eu-north-1.amazonaws.com/Interjera-Dizains/KML-dizaina-kartes/aizkaru-stangas/rigas-dizains-aizkaru-stangas-8.kml
+https://zaluzijas-un-aizkari.s3.eu-north-1.amazonaws.com/Interjera-Dizains/KML-dizaina-kartes/aizkaru-stangas/rigas-dizains-aizkaru-stangas-9.kml
+https://zaluzijas-un-aizkari.s3.eu-north-1.amazonaws.com/Interjera-Dizains/KML-dizaina-kartes/aizkaru-stangas/rigas-dizains-aizkaru-stangas-10.kml
